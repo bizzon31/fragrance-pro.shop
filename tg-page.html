@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Fragrance</title>
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i,600,600i&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Alegreya&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Alex+Brush&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat+Brush&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat&amp;display=swap">
+    <link rel="stylesheet" href="assets/fonts/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/fonts/simple-line-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
+    <link rel="stylesheet" href="assets/css/mystyle.css">
+    <link rel="stylesheet" href="assets/css/untitled-2.css">
+    <link rel="stylesheet" href="assets/css/untitled.css">
+    <link rel="stylesheet" href="assets/css/vanilla-zoom.min.css">
+</head>
+
+<body>
+    <div>
+        <div class="container p-5 bg-dark text-light" l="" style="background: linear-gradient(rgba(33,37,41,0.9), rgba(33,37,41,0.9) 100%), url(&quot;assets/img/background.jpg&quot;) center / cover no-repeat;">
+            <div class="text-center mb-5">
+                <h1>Contact Us</h1>
+                <hr class="bg-light w-25 mx-auto">
+                <p>Curabitur curae velit congue donec dapibus porta fermentum rhoncus, et</p>
+            </div>
+            <div style="height: 58px;">
+                <div class="alert alert-success alert-dismissible text-center mx-3 d-none" role="alert" id="alertSuccess"><button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button><span><strong>Yay!</strong> Your message sent to us successfully. Let we check soon when our staff online.</span></div>
+                <div class="alert alert-danger alert-dismissible text-center mx-3 d-none" role="alert" id="alertFailed"><button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button><span><strong>Whops!</strong> Your message failed to send, please try again after seconds.</span></div>
+            </div>
+            <div class="mt-5">
+                <form id="contactForm" action="https://script.google.com/macros/s/AKfycbzk-Nm7SLfQi8tdKcx41XehwX0im1onvHerUJm8bUHufoblw9UhgsiH1Rm1A8zLDw/exec" method="post">
+                    <div class="row">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div><label class="form-label" for="Name">Full Name</label><input class="form-control bg-transparent border-none border-white text-light" type="text" name="Name" placeholder="i.e Rania Amina" required="" minlength="3"></div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div><label class="form-label" for="Email">Email</label><input class="form-control bg-transparent border-none border-white text-light" type="email" name="Email" placeholder="i.e me@raniaamina.id" minlength="5" required=""></div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div><label class="form-label" for="WhatsApp">WhatsApp (Optional)</label><input class="form-control bg-transparent border-none border-white text-light" type="tel" name="WhatsApp" placeholder="i.e 6281234567890" minlength="11" pattern="[0-9]+" maxlength="14"></div>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <div><label class="form-label" for="Message">Message</label><textarea class="form-control bg-transparent border-none border-white text-light" rows="10" name="Message" placeholder="Tell us something here ..." spellcheck="true" wrap="soft" required="" minlength="10"></textarea></div>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <div>
+                                <div class="form-check"><input class="form-check-input bg-dark border-white shadow-none p-1" type="checkbox" id="checkTOS" onchange="document.getElementById(&#39;btnSubmit&#39;).disabled  = !this.checked;" checked=""><label class="form-check-label text-light" for="formCheck-1">By sending this message,&nbsp;<a class="text-warning" href="#">I Agree with Term of Service</a>&nbsp;of this site.</label></div>
+                            </div>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <div class="text-end"><button class="btn btn-primary btn-lg bg-light text-dark border-none shadow-none px-5" id="btnSubmit" type="submit">Send Message</button><button class="btn btn-primary btn-lg disabled bg-light text-dark border-none shadow-none d-none px-5" id="btnLoading" type="button" disabled=""><span class="spinner-border spinner-border-sm" role="status"></span>&nbsp;Sending ...</button></div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.js"></script>
+    <script src="assets/js/vanilla-zoom.js"></script>
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/show.js"></script>
+    <script src="assets/js/zectStudio_Web-Form-to-Google-Sheet--Telegram-Notification-Dark.js"></script>
+</body>
+
+</html>

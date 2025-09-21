@@ -1,0 +1,9 @@
+.clean-block.dark {
+  background-color: #f6f6f6;
+  background-color: #0a0b0d;
+}
+
+.btn-check:checked + .btn:focus, .btn-check:active + .btn:focus, .btn:active:focus, .btn.active:focus, .btn.show:focus {
+  box-shadow: var(--bs-btn-focus-box-shadow);
+}
+
